@@ -1,0 +1,10 @@
+Dear {name},
+
+Please reply to this email confirming the following delivery details:
+
+Delivered by When? <your answer>
+Delivered to Whom? <your answer>
+Delivery Method: <your answer>
+Customer Feedback: <your answer>
+
+Thank you for your prompt response.

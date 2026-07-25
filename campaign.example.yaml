@@ -1,0 +1,14 @@
+campaign_id: facr-q3-2026
+mail_backend: outlook_desktop   # outlook_desktop | smtp_imap
+subject: "FACR - Please Confirm Delivery Details [CID:facr-q3-2026]"
+body_file: templates/body.txt
+reminder_subject: "REMINDER - FACR Delivery Confirmation Needed [CID:facr-q3-2026]"
+reminder_body_file: templates/reminder_body.txt
+contact_file: contacts.csv
+imap_folder: INBOX
+attachments: []
+extract_fields:
+  delivered_by_when: "Delivered by When[?：:]\\s*(.+)"
+  delivered_to_whom: "Delivered to [Ww]hom[?：:]\\s*(.+)"
+  delivery_method: "Delivery [Mm]ethod[：:]\\s*(.+)"
+  customer_feedback: "Customer Feedback[：:]\\s*(.+)"

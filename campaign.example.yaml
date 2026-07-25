@@ -1,0 +1,14 @@
+campaign_id: q3-followup
+subject: Please confirm your information
+body_file: templates/body.txt
+reminder_subject: Reminder - Please reply to confirm
+auto_remind_after_hours: 48
+reminder_body_file: templates/reminder_body.txt
+contact_file: contacts.csv
+imap_folder: INBOX
+attachments:
+  - attachments/example.pdf
+extract_fields:
+  confirmed: "confirmed[:：]\\s*(yes|no)"
+  available_time: "available time[:：]\\s*(.+)"
+  phone: "phone[:：]\\s*([0-9+\\-\\s]{6,})"

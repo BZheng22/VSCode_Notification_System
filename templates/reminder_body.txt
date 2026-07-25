@@ -1,0 +1,6 @@
+Hi {name},
+
+This is a friendly reminder to reply to the previous email.
+Please share the requested information when you have a moment.
+
+Thank you.

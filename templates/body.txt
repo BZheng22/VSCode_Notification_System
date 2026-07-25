@@ -1,0 +1,8 @@
+Hi {name},
+
+Please reply to this email and provide the following information:
+1) confirmed: yes/no
+2) available time: <your time>
+3) phone: <your number>
+
+Thank you.

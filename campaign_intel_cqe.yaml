@@ -1,0 +1,16 @@
+campaign_id: intel-cqe-20260723
+mail_backend: outlook_desktop
+subject: CQE Action Required - Customer Delivery and Feedback Collection
+body_file: templates/body_cqe_notice.txt
+reminder_subject: Reminder - CQE Action Required (Deadline July 31st)
+auto_remind_after_hours: 24
+reminder_body_file: templates/body_cqe_notice.txt
+contact_file: contacts_intel.csv
+imap_folder: INBOX
+attachments:
+  - attachments/Package Identifier Implementation on Intel FCBGA Processors Rev5.pdf
+extract_fields:
+  delivered_by_when: "Delivered by\\s*When\\?[:：]?\\s*(.+)"
+  delivered_to_whom: "Delivered to whom[:：]?\\s*(.+)"
+  delivery_method: "Delivery method[:：]?\\s*(.+)"
+  customer_feedback: "Customer Feedback[:：]?\\s*(.+)"
